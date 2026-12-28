@@ -1,0 +1,13 @@
+PORTFOLIO — Yoram Botbol — BTS SIO SLAM
+
+1. Ouvre index.html dans ton navigateur pour voir le site.
+2. Pour modifier le contenu, édite UNIQUEMENT js/data.js (accueil + pages stage1, neurolink, stage2).
+   Chaque texte "À compléter" apparaît en orange sur le site : remplace-le.
+   Le badge en bas à gauche compte les éléments restants.
+3. Captures d'écran, attestations : mets-les dans assets/ ou docs/,
+   puis ajoute le chemin dans la rubrique "preuves" de data.js.
+4. Mise en ligne gratuite : dépose le dossier dans un dépôt GitHub
+   (ex. Yoram1111.github.io) et active GitHub Pages.
+
+Attention : docs/CV_Yoram_Botbol.pdf contient ton adresse, ta date de naissance
+et ton téléphone. Remplace-le par une version sans ces infos avant de publier.
